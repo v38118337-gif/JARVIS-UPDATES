@@ -1,7 +1,7 @@
 {
-  "versionCode": 9,
-  "versionName": "0.9.0",
-  "apkUrl": "https://github.com/v38118337-gif/JARVIS-UPDATES/releases/download/v0.9.0/jarvis-0.9.0.apk",
-  "sha256": "f2a02e267907d834e544387724f792c147b7fcf353e501c4627f2b38772895d4",
-  "releaseNotes": "JARVIS 0.9.0: roteamento multi-modelo gratuito, revisão verificável, recuperação de tarefas e leitura segura de pastas de projeto."
+  "versionCode": 10,
+  "versionName": "0.9.1",
+  "apkUrl": "https://github.com/v38118337-gif/JARVIS-UPDATES/releases/download/v0.9.1/jarvis-0.9.1.apk",
+  "sha256": "205b9c0b62120cb1883857a10ef6da17698f71a1d0b94b8eddbea8b29824f156",
+  "releaseNotes": "JARVIS 0.9.1: roteamento multi-modelo gratuito, revisão verificável, recuperação de tarefas e leitura segura de pastas de projeto."
 }
