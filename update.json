@@ -1,7 +1,7 @@
 {
-  "versionCode": 7,
-  "versionName": "0.7.0",
-  "apkUrl": "https://github.com/v38118337-gif/JARVIS-UPDATES/releases/download/v0.7.0/jarvis-0.7.0.apk",
-  "sha256": "ae45815e53b70a06274b34c5dc5724bdf687302b60abfaaa96f61713817c7761",
-  "releaseNotes": "Atualização do JARVIS 0.7.0: atualizador integrado, verificação SHA-256 e melhorias de estabilidade."
+  "versionCode": 8,
+  "versionName": "0.8.0",
+  "apkUrl": "https://github.com/v38118337-gif/JARVIS-UPDATES/releases/download/v0.8.0/jarvis-0.8.0.apk",
+  "sha256": "3b82cfce28e67eaefc069110b25f59882189ee2845ea84fdad338f3c7a57dec1",
+  "releaseNotes": "JARVIS 0.8.0: roteamento multi-modelo gratuito, revisão verificável, recuperação de tarefas e leitura segura de pastas de projeto."
 }
